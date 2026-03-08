@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevPath - Developer Learning Roadmaps</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">🛤️</span>
+                <h1>DevPath</h1>
+            </div>
+            <p class="tagline">Your personalized developer learning journey</p>
+        </header>
+
+        <main class="main-content">
+            <section class="skill-selector">
+                <h2>Choose Your Path</h2>
+                <p class="section-desc">Select a skill to generate your personalized learning roadmap</p>
+                
+                <div class="skill-cards">
+                    <button class="skill-card" data-skill="webdev">
+                        <span class="skill-icon">🌐</span>
+                        <h3>Web Development</h3>
+                        <p>Frontend & Full-stack web technologies</p>
+                    </button>
+                    
+                    <button class="skill-card" data-skill="ai">
+                        <span class="skill-icon">🤖</span>
+                        <h3>AI & Machine Learning</h3>
+                        <p>Artificial intelligence & data science</p>
+                    </button>
+                    
+                    <button class="skill-card" data-skill="web3">
+                        <span class="skill-icon">⛓️</span>
+                        <h3>Web3 & Blockchain</h3>
+                        <p>Decentralized applications & smart contracts</p>
+                    </button>
+                    
+                    <button class="skill-card" data-skill="backend">
+                        <span class="skill-icon">⚙️</span>
+                        <h3>Backend Development</h3>
+                        <p>Server-side programming & APIs</p>
+                    </button>
+                </div>
+            </section>
+
+            <section class="roadmap-section hidden" id="roadmapSection">
+                <div class="roadmap-header">
+                    <div class="roadmap-title-area">
+                        <span class="roadmap-icon" id="roadmapIcon"></span>
+                        <h2 id="roadmapTitle">Learning Roadmap</h2>
+                    </div>
+                    <div class="roadmap-actions">
+                        <button class="btn btn-secondary" id="backBtn">
+                            <span>←</span> Back
+                        </button>
+                        <button class="btn btn-primary" id="saveBtn">
+                            <span>💾</span> Save Roadmap
+                        </button>
+                    </div>
+                </div>
+
+                <div class="progress-bar-container">
+                    <div class="progress-info">
+                        <span>Progress</span>
+                        <span id="progressText">0%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                </div>
+
+                <div class="roadmap-timeline" id="roadmapTimeline">
+                </div>
+            </section>
+
+            <section class="saved-roadmaps-section" id="savedSection">
+                <h2>📚 Saved Roadmaps</h2>
+                <div class="saved-roadmaps" id="savedRoadmaps">
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>DevPath © 2026 - Start your developer journey today</p>
+        </footer>
+    </div>
+
+    <div class="toast hidden" id="toast">
+        <span class="toast-icon">✓</span>
+        <span class="toast-message" id="toastMessage">Roadmap saved successfully!</span>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
